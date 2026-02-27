@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Meri Pruall 🥳</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  color:white;
+  overflow-x:hidden;
+  background: linear-gradient(-45deg,#ff4e8d,#ff2e73,#ff8fab,#ffb3c6);
+  background-size:400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.page{
+  display:none;
+  text-align:center;
+  padding:40px 20px;
+}
+
+.active{
+  display:block;
+}
+
+.card{
+  background:rgba(0,0,0,0.45);
+  padding:30px;
+  border-radius:20px;
+  max-width:800px;
+  margin:auto;
+  backdrop-filter:blur(12px);
+}
+
+button{
+  padding:12px 25px;
+  margin:10px;
+  border:none;
+  border-radius:25px;
+  font-weight:bold;
+  cursor:pointer;
+  background:white;
+  color:#ff2e73;
+  transition:0.3s;
+  position:relative;
+}
+
+button:hover{
+  transform:scale(1.1);
+}
+
+/* Countdown */
+#countdown{
+  position:fixed;
+  inset:0;
+  background:black;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+  flex-direction:column;
+}
+
+#countText{
+  font-size:20vw;
+  font-weight:bold;
+  text-shadow:0 0 60px pink;
+  animation:zoom 1s ease;
+}
+
+.finalBigText{
+  font-size:8vw;
+  text-align:center;
+  text-shadow:0 0 30px pink;
+  animation:zoom 1.2s ease;
+}
+
+@keyframes zoom{
+  from{transform:scale(0.3);}
+  to{transform:scale(1);}
+}
+
+/* Confetti */
+.confetti{
+  position:fixed;
+  width:10px;
+  height:10px;
+  top:-10px;
+  pointer-events:none;
+  animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh) rotate(720deg);
+    opacity:0;
+  }
+}
+
+/* Floating text */
+.floating{
+  position:fixed;
+  bottom:-30px;
+  opacity:0.4;
+  pointer-events:none;
+  animation: floatUp 8s linear infinite;
+  font-weight:bold;
+  z-index:1;
+}
+
+@keyframes floatUp{
+  0%{transform:translateY(0);}
+  100%{transform:translateY(-110vh);}
+}
+
+/* Teddy */
+#teddy{
+  font-size:120px;
+  animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+}
+</style>
+</head>
+<body>
+
+<!-- Music -->
+<audio id="birthdaySong" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4e9f4f3e3a.mp3?filename=happy-birthday-to-you-piano-version-13579.mp3" type="audio/mpeg">
+</audio>
+
+<div id="page1" class="page active">
+<div class="card">
+<h2>Enter Password 🎂</h2>
+<input type="password" id="pass"><br><br>
+<button onclick="checkPass()">Enter</button>
+</div>
+</div>
+
+<div id="page2" class="page">
+<div class="card">
+<h2>Want to see surprise?</h2>
+<button onclick="show(3)">Yes</button>
+<button onclick="show(4)">No</button>
+</div>
+</div>
+
+<div id="page4" class="page">
+<div class="card">
+<p>Tera bdy hoga pr chlegi meri he surprise toh dekhna he pdega</p>
+<button onclick="show(3)">Lets see surprise</button>
+</div>
+</div>
+
+<div id="page3" class="page">
+<div class="card">
+<p>Shakal dekhi h jo surprise chaiye ? Muh dhoke aa fr milega surprise… 😂😂</p>
+<button onclick="show(5)">Next</button>
+</div>
+</div>
+
+<div id="page5" class="page">
+<div class="card">
+<p>Besharam h bina muh dhoye he next krdia… 😑😑🫶🏻🫶🏻</p>
+<button onclick="startCountdown()">Prualllllllllllllllllll ka surprise</button>
+</div>
+</div>
+
+<div id="page6" class="page">
+<div class="card">
+<h2>🎉 HAPPY BIRTHDAY PRUALLLLLLLLLLLLLLL 🥳</h2>
+<p>Meri Prualllllllllllllllllll aaj tera din h bht khaas din h tuje apna bdy ni psnd pr mere liye aaj bht special day h or muje 100% pta h k tuje bss islie ni psnd kyuki tuje kisi ne khaas feel ni krwaya.
+Pr syd bhagwaan ne teri suni h or muje teri life m bheja h,
+Orrr islie aaj tere liye itne efforts lgaye jaree h beteeee respct krlee.
+Or dekh kitna bda pgl hu bdy k lie bnai h ky bt krne lga 😂.
+Chl ab point p aate haii
+Happiessttt Birthdayyyy too youuuuuuuuuuuu 🫀🥳🎂.
+Tuje duniya ki hr khushiya mile mere hisse ki khushi tuje miljaye ooorrrrrr sbseeee acha hogaaa k m he tuje miljau 😁😁.
+Chl ye toh hone se rahaa but mere hisse ki khushi toh mile he mile.
+Or m ye bhi chhata hu k teri khushi ka reason bnu m hmesha kbh tuje dukhi na kru.
+M bhot baar kr deta hu but yrr wo merse glti ho jati h m mnn se ni krta or ye chiz muje late realise hoti h 😕😟.
+Mne bhot br bola h durr jane ki baat mt kiya kr lekin tu sunti he ni h pta nhi kyu hr br same chiz krti h.
+Beta tera bdy hoga apne ghr m toh ese he glti ginwaunga krle jo krna h rokk ske toh rokk lio 🤪🤪.
+Are chorddd aaj mzk ni aaj tera din h aaj tuje khush krne ki zimmedari meri.
+Yaar tu bhot achi h tu saari khushiyan deserve krti h.
+Seriously tuje khone se bht jaada drta hu m.
+Chl theekkkk haiii khush rhiyooooo enjoyyy krioo or bhulio mt
+1. tuje pyar krne wala bhi h
+2. tere sath dosti nibhane wala bhi h 
+3. tera khyaal rkhne wala bhi h 
+4. tuje khone se drne wala bhi h
+5. Tuje khush krne wala bhi h
+6. Tere liye efforts lgane wala bhi h
+7. Or zindgi bhr k liye tera stand lene wala bhi h
+Ab Byeeeeeeeeeeeeee.
+Happiessstttttttt Birthdayyyyy Againnnnnn. 🫀🩷💚🧡🩵🤍❤️🖤🩶🖤🩶🤎💛💙💚🖤❤️🩵🤍🩵🤎🩶💚😑💚💚🫀🖤💚🫶🏻💚💖💚❤️🖤🫀🤎💜❤️🤎💚💚🫀🖤❤️💜💜🤎🧡💛🧡💚💛🩶🤎🩶🤎🩶🤎🩶🤎🤎🩶💚🧡💚🤎❤️🤎🤎❤️🤎🫶🏻🫶🏻🫶🏻🫶🏻🫶🏻🫀🫶🏻🫀🫶🏻🫀🫶🏻🫀🫶🏻🫀🫶🏻🫀🫶🏻🫀🫶🏻🫀🩷💚.</p>
+<button onclick="show(7)">Next</button>
+</div>
+</div>
+
+<div id="page7" class="page">
+<div class="card">
+<h2>Ab mood khrb hoga teraaa 🤪🤪🥳🥳</h2>
+<button onclick="show(8)">Next</button>
+</div>
+</div>
+
+<div id="page8" class="page">
+<div class="card">
+<h2>Do you like the surprise or me ?</h2>
+<button id="surpriseBtn" onclick="dodge()">Surprise</button>
+<button id="youBtn" onclick="show(9)">You karhana</button>
+</div>
+</div>
+
+<div id="page9" class="page">
+<div class="card">
+<h2>Ohh you likee meeeee?? 🥹🥹🥹</h2>
+<div id="teddy">🧸💖</div>
+</div>
+</div>
+
+<div id="countdown">
+<h1 id="countText">3</h1>
+</div>
+
+<script>
+const song=document.getElementById("birthdaySong");
+
+function show(num){
+  document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+  document.getElementById("page"+num).classList.add("active");
+}
+
+function checkPass(){
+  if(document.getElementById("pass").value.trim().toLowerCase()==="pruall"){
+    show(2);
+  } else {
+    alert("Wrong password 😒");
+  }
+}
+
+function startCountdown(){
+  let count=3;
+  const cd=document.getElementById("countdown");
+  const text=document.getElementById("countText");
+
+  cd.style.display="flex";
+  text.innerText="3";
+
+  const interval=setInterval(()=>{
+    count--;
+    if(count>0){
+      text.innerText=count;
+    } else {
+      clearInterval(interval);
+      text.innerHTML='<div class="finalBigText">HAPPY BIRTHDAY PRUALLLLLLLLLLLLLLL 🥳</div>';
+      launchConfetti();
+      song.play().catch(()=>{});
+      setTimeout(()=>{
+        cd.style.display="none";
+        show(6);
+      },2500);
+    }
+  },1000);
+}
+
+function launchConfetti(){
+  for(let i=0;i<200;i++){
+    let conf=document.createElement("div");
+    conf.className="confetti";
+    conf.style.left=Math.random()*100+"vw";
+    conf.style.backgroundColor = `hsl(${Math.random()*360},100%,50%)`;
+    document.body.appendChild(conf);
+    setTimeout(()=>conf.remove(),4000);
+  }
+}
+
+setInterval(()=>{
+  const el=document.createElement("div");
+  el.className="floating";
+  el.innerHTML="Happy Birthday Meri Pruall 🥳";
+  el.style.left=Math.random()*100+"vw";
+  el.style.fontSize=(Math.random()*15+15)+"px";
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),8000);
+},1200);
+
+function dodge(){
+  const btn=document.getElementById("surpriseBtn");
+  btn.style.position="absolute";
+  btn.style.top=Math.random()*200+"px";
+  btn.style.left=Math.random()*200+"px";
+  document.getElementById("youBtn").style.transform="scale(1.3)";
+}
+</script>
+
+</body>
+</html>
